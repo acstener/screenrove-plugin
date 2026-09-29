@@ -1,0 +1,10 @@
+{
+  "name": "screenrove",
+  "displayName": "Screenrove",
+  "version": "1.0.0",
+  "description": "Build UI from real product references. Search captured screens from Linear, Stripe, Vercel, Airbnb and more, pick one side by side, and get a build prompt with the screenshot and measured design guide. Also compares your own screens with the closest real ones.",
+  "author": { "name": "Screenrove", "url": "https://screenrove.com" },
+  "homepage": "https://screenrove.com/agents",
+  "license": "MIT",
+  "keywords": ["design", "ui", "references", "onboarding", "pricing", "inspiration"]
+}
