@@ -9,7 +9,7 @@ Screenrove holds real captures of 30+ live products (among them Linear, Stripe, 
 
 When the user should pick the reference, which is most of the time:
 
-1. Call `pick_reference` with short search words (`q`, e.g. "pricing" or "onboarding"), and `goal` set to what the user is building. Use `screens` instead of `q` if you already have screen ids.
+1. Call `pick_reference` with short search words (`q`, e.g. "pricing" or "onboarding") and/or tag filters (`pattern`, `state`, `component`, `task`; see below), and `goal` set to what the user is building. Use `screens` instead if you already have screen ids, for example from `search_screens` or `find_related_screens`.
 2. Showing the options:
    - In claude.ai, Claude Desktop and Cowork, the picker appears in the conversation. Tell the user to click the one they want.
    - In Claude Code or any client without the in-chat picker, open the returned `url` for them (on macOS run `open "<url>"`), or give them the link. Say that `canvasUrl` is a zoomable canvas view of the same options if they want to see long pages in full.
@@ -18,9 +18,22 @@ When the user should pick the reference, which is most of the time:
 
 If the result is `dismissed`, ask what they want instead and search with different words.
 
+## Search by design problem
+
+Every screen is tagged on four facets: **task** (what the person is doing, e.g. `create`, `invite`, `choose-plan`), **pattern** (the screen archetype, e.g. `pricing-page`, `list-view`, `board-view`, `settings`, `create-flow`), **component** (e.g. `modal`, `date-picker`, `comparison-table`) and **state** (e.g. `empty`, `first-run`, `filtered`, `error`).
+
+- Translate the request into tags: "an empty projects table" is `pattern: "list-view,table-view"` with `state: "empty"`. Commas mean any of them; different facets must all match. Labels and aliases work too ("kanban", "zero state").
+- Call `list_tags` when unsure of the vocabulary. Results include `refine`, the commonest other tags among the matches, for narrowing a broad search.
+- Plain keywords (`q`) also match tags, titles and notes, and can be combined with tag filters. If `partial` is true, no screen matched every word.
+- Once one screen fits, `find_related_screens` returns the same problem solved in other products, each with why it matched. Use it to give the user a real choice across products.
+
+## Combine several references
+
+When the user wants parts of different products ("Linear's issue composer with Stripe's look"), call `build_recipe` with up to 6 `screens`, each written as `"screen-id: what to take from it"`, plus `style` (the product whose measured visual language to use), `goal` and `stack`. It returns one brief: structure from each screen, every visual token from the style only, with the conflicts spelled out, and the screenshots attached. Without `style` it tells you to use the project's own design system. Follow the brief as you would a handoff.
+
 ## Look things up directly
 
-- `search_screens`: find screens by keyword, product or kind (`flow`, `marketing`, `product`).
+- `search_screens`: find screens by keyword or tags, filtered by product, kind (`flow`, `marketing`, `product`) or scope.
 - `list_products`: every product with its capture date and what its collection covers. Some are marketing pages only.
 - `list_flows` and `get_flow`: captured journeys (onboarding, signup, checkout, booking) step by step, with the transitions between steps.
 - `get_screen_image`: see a screenshot. Long pages return the top of the page; `size: "full"` returns the whole page, which can be too large to view.

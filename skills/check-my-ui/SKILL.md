@@ -14,4 +14,5 @@ Use Screenrove's `check_my_ui` tool to compare the user's UI with the closest re
    - `planCount`: for pricing screens.
 3. The report lists the closest references with observed facts: plan counts, section order, common sections the references have that the user's lacks, and flow lengths compared only with flows of the same kind. The best match's screenshot is attached.
 4. Turn the facts into suggestions for the user, and say clearly which parts are observations and which are your recommendations. Don't treat another product's choice as automatically right.
-5. If the user wants to rebuild from one of the references, call `pick_reference` with those `screens` ids so they can choose, then follow the ui-references workflow.
+5. To show more products that solve the same problem as a reference, call `find_related_screens` with its id.
+6. If the user wants to rebuild from one of the references, call `pick_reference` with those `screens` ids so they can choose, then follow the ui-references workflow.
