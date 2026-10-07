@@ -1,6 +1,6 @@
 # Screenrove
 
-Build UI from real product references. Screenrove is a library of real interfaces captured from live products: onboarding flows, pricing and marketing pages, and in-app screens from Linear, Stripe, Vercel, Airbnb, Notion, Duolingo, Raycast, Cal.com, Framer and Supabase. Every screen has notes on what it does, observed interactions and a measured design guide.
+Build UI from real product references. Screenrove is a library of real interfaces captured from live products: onboarding flows, signed-in product journeys, pricing and marketing pages from 30+ products, including Linear, Stripe, Vercel, Notion, Figma, Airtable, Todoist, Zapier, Resend, Duolingo and Airbnb. Every screen has notes on what it does, observed interactions and a measured design guide, and each collection says what it covers: marketing pages only, a public demo, or a signed-in journey.
 
 ## Use it
 
