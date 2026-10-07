@@ -6,6 +6,10 @@ Build UI from real product references. Screenrove is a library of real interface
 
 Ask Claude for references while you build: "Find me some pricing page references and let me pick one." Claude shows a few real screens side by side (right in the chat on claude.ai, Claude Desktop and Cowork; in your browser from Claude Code). Click the one you want and Claude builds from it, using the screenshot, the notes and the design guide, with your own branding and content.
 
+Search by design problem: "Show me empty states for a projects table" or "How do other products do a kanban board?" Claude searches by task, pattern, component and state, and can show the same screen from other products.
+
+Combine references: "Use Linear's issue composer and Vercel's pricing layout, in Stripe's style." Claude puts the chosen screens and one visual style into a single brief, with the conflicts resolved, and builds from it.
+
 Ask for a review: "Check my onboarding against real products." Claude describes your screen's structure to Screenrove and reports how the closest real references compare, such as plan counts, missing sections and flow lengths.
 
 The plugin has two skills, `ui-references` and `check-my-ui`, and connects to the Screenrove MCP server at `https://screenrove.com/mcp`. No account or key is needed.
