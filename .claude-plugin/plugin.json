@@ -1,10 +1,25 @@
 {
   "name": "screenrove",
   "displayName": "Screenrove",
-  "version": "1.2.0",
-  "description": "Build UI from real product references. Search captured screens and flows from 30+ products like Linear, Stripe and Notion by design problem, see how other products solve the same screen, pick one side by side or combine several into one brief, and get a build prompt with the screenshot and measured design guide. Also compares your own screens with the closest real ones.",
-  "author": { "name": "Screenrove", "url": "https://screenrove.com" },
+  "version": "1.3.0",
+  "description": "Build UI from real product references. Search 6,900+ captured screens and flows from 190+ products like Linear, Stripe and Notion by design problem, pick one side by side or combine several into one brief, match a product's measured fonts and colours, add motion and sound polish from real specs, compare competitors' pricing, and ground product names and logos in real ones. Also compares your own screens with the closest real ones.",
+  "author": {
+    "name": "Screenrove",
+    "url": "https://screenrove.com"
+  },
   "homepage": "https://screenrove.com/agents",
   "license": "MIT",
-  "keywords": ["design", "ui", "references", "onboarding", "pricing", "inspiration"]
+  "keywords": [
+    "design",
+    "ui",
+    "references",
+    "onboarding",
+    "pricing",
+    "inspiration",
+    "motion",
+    "animation",
+    "branding",
+    "naming",
+    "logo"
+  ]
 }

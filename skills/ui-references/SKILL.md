@@ -3,7 +3,7 @@ name: ui-references
 description: Find real product screens to build a UI from. Use when the user is designing or building a screen or flow (pricing page, signup, onboarding, empty state, dashboard, settings, checkout, booking, search, landing page) and wants inspiration, references, examples of how other products do it, or asks to build something "like Stripe" or "like Linear".
 ---
 
-Screenrove holds real captures of 30+ live products (among them Linear, Stripe, Vercel, Notion, Figma, Airtable, Todoist, Zapier, Resend, Duolingo and Airbnb) with notes, observed interactions and measured design guides. Use its tools rather than describing products from memory.
+Screenrove holds real captures of 190+ live products (among them Linear, Stripe, Vercel, Notion, Figma, Airtable, Todoist, Zapier, Resend, Duolingo and Airbnb) with notes, observed interactions and measured design guides. Use its tools rather than describing products from memory.
 
 ## Let the user choose (default)
 
@@ -37,7 +37,8 @@ When the user wants parts of different products ("Linear's issue composer with S
 - `list_products`: every product with its capture date and what its collection covers. Some are marketing pages only.
 - `list_flows` and `get_flow`: captured journeys (onboarding, signup, checkout, booking) step by step, with the transitions between steps.
 - `get_screen_image`: see a screenshot. Long pages return the top of the page; `size: "full"` returns the whole page, which can be too large to view.
-- `get_design`: the measured palette, type scale and layout notes for a product. Marketing and product UI are measured separately.
+- `get_design`: the measured palette, type scale and layout notes for a product. Marketing and product UI are measured separately. For a full "look like X" job, see the match-a-style skill.
+- For animation and sounds once the screen is built, see the ui-polish skill.
 - `compare_screens`: two captured screens side by side, or one screen against a description of what the user is building.
 - `build_handoff`: a complete build prompt for `{product}-onboarding`, `{product}-collection` or any screen id, with an optional `goal` and `stack`.
 

@@ -1,6 +1,6 @@
 # Screenrove
 
-Build UI from real product references. Screenrove is a library of real interfaces captured from live products: onboarding flows, signed-in product journeys, pricing and marketing pages from 30+ products, including Linear, Stripe, Vercel, Notion, Figma, Airtable, Todoist, Zapier, Resend, Duolingo and Airbnb. Every screen has notes on what it does, observed interactions and a measured design guide, and each collection says what it covers: marketing pages only, a public demo, or a signed-in journey.
+Build UI from real product references. Screenrove is a library of real interfaces captured from live products: onboarding flows, signed-in product journeys, pricing and marketing pages from 190+ products (6,900+ screens), including Linear, Stripe, Vercel, Notion, Figma, Airtable, Todoist, Zapier, Resend, Duolingo and Airbnb. Every screen has notes on what it does, observed interactions and a measured design guide, and each collection says what it covers: marketing pages only, a public demo, or a signed-in journey.
 
 ## Use it
 
@@ -12,7 +12,15 @@ Combine references: "Use Linear's issue composer and Vercel's pricing layout, in
 
 Ask for a review: "Check my onboarding against real products." Claude describes your screen's structure to Screenrove and reports how the closest real references compare, such as plan counts, missing sections and flow lengths.
 
-The plugin has two skills, `ui-references` and `check-my-ui`, and connects to the Screenrove MCP server at `https://screenrove.com/mcp`. No account or key is needed.
+Polish an interface: "Add some polish and sounds to this dashboard." Claude maps each part of your UI to real animations and sounds from the motion library and builds them from exact specs and code.
+
+Match a look: "Make this feel like Linear." Claude uses the product's measured fonts (with free alternatives for licensed ones), palette and type scale, plus its real screens.
+
+Research competitors: "Compare Notion, Asana and Slack pricing." Claude returns a fact table with capture dates.
+
+Name it: "Short invented names for an AI tool on .ai" or "Logo references: lettermarks on a rounded tile." Claude grounds ideas in about 700 real product names and real logos, and proposes original ones.
+
+The plugin has six skills, `ui-references`, `check-my-ui`, `ui-polish`, `match-a-style`, `competitor-research` and `naming-and-logos`, and connects to the Screenrove MCP server at `https://screenrove.com/mcp`. No account or key is needed.
 
 ## Data
 
