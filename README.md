@@ -30,12 +30,12 @@ Research competitors: "Compare Notion, Asana and Slack pricing." Claude returns 
 
 Name it: "Short invented names for an AI tool on .ai" or "Logo references: lettermarks on a rounded tile." Claude grounds ideas in about 700 real product names and real logos, and proposes original ones.
 
-The plugin has six skills, `ui-references`, `check-my-ui`, `ui-polish`, `match-a-style`, `competitor-research` and `naming-and-logos`, and connects to the Screenrove MCP server at `https://screenrove.com/mcp`.
+The plugin has seven skills, `ui-references`, `check-my-ui`, `ui-polish`, `match-a-style`, `competitor-research`, `onboarding-emails` and `naming-and-logos`, and connects to the Screenrove MCP server at `https://screenrove.com/mcp`.
 
 ## How Claude knows to use it
 
-- **The `ui-references` skill** says when it applies: designing, building, redesigning or polishing any screen or flow.
-- **One hook** (`hooks/ui-prompt.mjs`, `UserPromptSubmit`). When your prompt mentions something visual (a page, screen, component, layout or look), it adds one line of context (about 60 tokens): if this asks for UI work and you haven't said otherwise, check how real products do the screen with Screenrove first. It never blocks, never changes your prompt, prints nothing for other prompts and sends nothing anywhere. Turn it off with `SCREENROVE_HOOK=0` in your environment, or disable the plugin in `/plugin`.
+- **The skills** say when they apply: designing, building or polishing any screen, planning a flow or its UX, a design review, pricing and competitors, onboarding emails, motion, naming and logos.
+- **One hook** (`hooks/ui-prompt.mjs`, `UserPromptSubmit`). When your prompt touches product design (a page, screen, component, flow, UX, pricing, onboarding emails, animation, a name or a logo), it adds one line of context (about 80 tokens): if this is UI, UX or product-design work and you haven't said otherwise, check how real products do it with Screenrove first. It never blocks, never changes your prompt, prints nothing for other prompts and sends nothing anywhere. Turn it off with `SCREENROVE_HOOK=0` in your environment, or disable the plugin in `/plugin`.
 - **The server's own instructions** say the same, for clients without the plugin.
 
 Say "don't use references" (or put it in your CLAUDE.md) and Claude skips it.

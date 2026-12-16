@@ -1,6 +1,6 @@
 ---
 name: competitor-research
-description: Research how real products price, structure and lay out their UI, without building anything. Use when the user asks to compare competitors' pricing, "how much does X charge", "what plans do Notion and Asana have", wants to compare two products' screens, or wants to explore a competitor's whole product.
+description: Research how real products price, package, structure and lay out their UI, without building anything. Use when the user asks what to charge or how to structure plans and tiers, compares competitors' pricing ("how much does X charge", "what plans do Notion and Asana have"), wants to compare two products' screens, or wants to explore a competitor's whole product, even if they don't mention Screenrove.
 ---
 
 Use Screenrove's captured data for facts rather than memory, and always give the capture date: prices and plans change.
