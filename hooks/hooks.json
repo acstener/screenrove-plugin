@@ -1,0 +1,12 @@
+{
+  "description": "One line of context when a prompt looks like UI work, so Claude checks real references first. Silent otherwise.",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/ui-prompt.mjs\"", "timeout": 5 }
+        ]
+      }
+    ]
+  }
+}

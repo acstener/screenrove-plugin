@@ -1,13 +1,21 @@
 ---
 name: ui-references
-description: Find real product screens to build a UI from. Use when the user is designing or building a screen or flow (pricing page, signup, onboarding, empty state, dashboard, settings, checkout, booking, search, landing page) and wants inspiration, references, examples of how other products do it, or asks to build something "like Stripe" or "like Linear".
+description: Look at how real products do a screen before designing or building it. Use whenever the user asks you to design, build, redesign, restyle, improve or polish any user interface: a landing or marketing page, pricing page, signup or login, onboarding flow, settings screen, dashboard, empty state, nav or mobile menu, modal, table, form, checkout or any other screen or flow, even if they don't mention references, inspiration or Screenrove. Also use when they ask for UI inspiration, examples, "how do other apps do X", or something "like Stripe" or "like Linear". Not for changes that aren't visual (logic, data fetching, copy-only edits).
 ---
 
-Screenrove holds real captures of 190+ live products (among them Linear, Stripe, Vercel, Notion, Figma, Airtable, Todoist, Zapier, Resend, Duolingo and Airbnb) with notes, observed interactions and measured design guides. Use its tools rather than describing products from memory.
+Screenrove holds real captures of 220+ live products (among them Linear, Stripe, Vercel, Notion, Figma, Airtable, Todoist, Zapier, Resend, Duolingo and Airbnb) with notes, observed interactions and measured design guides. Use its tools rather than describing products from memory, and look before you write UI: a model's idea of "a good pricing page" is an average; a real one has decisions in it.
 
-## Let the user choose (default)
+## Quick look (default when the user just asked you to build something)
 
-When the user should pick the reference, which is most of the time:
+1. Call `search_screens` with the screen you're about to build (`q`, e.g. "pricing page", "settings", "empty project list"; add tag filters below when it helps).
+2. Call `get_screen_image` on 1 to 3 of the best results and look at them: layout, hierarchy, spacing, what each section is for.
+3. Build with the user's own stack, brand, colours and copy, taking structure and the decisions you saw, not the reference's words or logo. Tell the user in one line which screens you looked at (product and link), so they can ask for a different direction.
+
+One search is enough for a small change. If the user says they don't want references, skip this.
+
+## Let the user choose
+
+When the user wants to pick the reference, or the direction is open and they're there to choose:
 
 1. Call `pick_reference` with short search words (`q`, e.g. "pricing" or "onboarding") and/or tag filters (`pattern`, `state`, `component`, `task`; see below), and `goal` set to what the user is building. Use `screens` instead if you already have screen ids, for example from `search_screens` or `find_related_screens`.
 2. Showing the options:

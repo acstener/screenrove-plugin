@@ -1,0 +1,20 @@
+{
+  "name": "screenrove",
+  "owner": {
+    "name": "Screenrove",
+    "url": "https://screenrove.com"
+  },
+  "metadata": {
+    "description": "The Screenrove plugin for Claude Code: real UI references for every screen you build."
+  },
+  "plugins": [
+    {
+      "name": "screenrove",
+      "source": "./",
+      "description": "Real UI references for every screen you build. Claude checks how real products (Linear, Stripe, Notion and 220 more; 8,400+ captured screens) do a page or flow before it designs or builds one, then builds from what it saw with your brand. Also matches a product's measured fonts and colours, adds motion polish from real specs, compares competitors' pricing, and grounds names and logos in real ones.",
+      "version": "1.4.0",
+      "homepage": "https://screenrove.com/agents",
+      "category": "design"
+    }
+  ]
+}
