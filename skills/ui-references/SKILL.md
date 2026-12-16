@@ -1,13 +1,21 @@
 ---
 name: ui-references
-description: Find real product screens to build a UI from. Use when the user is designing or building a screen or flow (pricing page, signup, onboarding, empty state, dashboard, settings, checkout, booking, search, landing page) and wants inspiration, references, examples of how other products do it, or asks to build something "like Stripe" or "like Linear".
+description: Look at how real products do a screen or flow before designing, building or planning it. Use whenever the user's task touches UI or UX: designing, building, redesigning, restyling, improving or polishing any interface (a landing or marketing page, pricing page, signup or login, onboarding flow, settings screen, dashboard, empty state, nav or mobile menu, modal, table, form, checkout or any other screen), or planning or improving a user flow or its UX (steps, drop-off, first-run experience, information architecture), even if they don't mention references, inspiration or Screenrove. Also use for UI inspiration, examples, "how do other apps do X", or something "like Stripe" or "like Linear". Not for changes with nothing visual or experiential in them (logic, data fetching, tests).
 ---
 
-Screenrove holds real captures of 30+ live products (among them Linear, Stripe, Vercel, Notion, Figma, Airtable, Todoist, Zapier, Resend, Duolingo and Airbnb) with notes, observed interactions and measured design guides. Use its tools rather than describing products from memory.
+Screenrove holds real captures of 220+ live products (among them Linear, Stripe, Vercel, Notion, Figma, Airtable, Todoist, Zapier, Resend, Duolingo and Airbnb) with notes, observed interactions and measured design guides. Use its tools rather than describing products from memory, and look before you write UI: a model's idea of "a good pricing page" is an average; a real one has decisions in it.
 
-## Let the user choose (default)
+## Quick look (default when the user just asked you to build something)
 
-When the user should pick the reference, which is most of the time:
+1. Call `search_screens` with the screen you're about to build (`q`, e.g. "pricing page", "settings", "empty project list"; add tag filters below when it helps).
+2. Call `get_screen_image` on 1 to 3 of the best results and look at them: layout, hierarchy, spacing, what each section is for.
+3. Build with the user's own stack, brand, colours and copy, taking structure and the decisions you saw, not the reference's words or logo. Tell the user in one line which screens you looked at (product and link), so they can ask for a different direction.
+
+One search is enough for a small change. If the user says they don't want references, skip this.
+
+## Let the user choose
+
+When the user wants to pick the reference, or the direction is open and they're there to choose:
 
 1. Call `pick_reference` with short search words (`q`, e.g. "pricing" or "onboarding") and/or tag filters (`pattern`, `state`, `component`, `task`; see below), and `goal` set to what the user is building. Use `screens` instead if you already have screen ids, for example from `search_screens` or `find_related_screens`.
 2. Showing the options:
@@ -37,7 +45,8 @@ When the user wants parts of different products ("Linear's issue composer with S
 - `list_products`: every product with its capture date and what its collection covers. Some are marketing pages only.
 - `list_flows` and `get_flow`: captured journeys (onboarding, signup, checkout, booking) step by step, with the transitions between steps.
 - `get_screen_image`: see a screenshot. Long pages return the top of the page; `size: "full"` returns the whole page, which can be too large to view.
-- `get_design`: the measured palette, type scale and layout notes for a product. Marketing and product UI are measured separately.
+- `get_design`: the measured palette, type scale and layout notes for a product. Marketing and product UI are measured separately. For a full "look like X" job, see the match-a-style skill.
+- For animation and sounds once the screen is built, see the ui-polish skill.
 - `compare_screens`: two captured screens side by side, or one screen against a description of what the user is building.
 - `build_handoff`: a complete build prompt for `{product}-onboarding`, `{product}-collection` or any screen id, with an optional `goal` and `stack`.
 

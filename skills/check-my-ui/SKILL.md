@@ -1,6 +1,6 @@
 ---
 name: check-my-ui
-description: Compare the user's own screen or flow with real products. Use when the user asks for a design review, asks how their UI compares with other apps, wants to know if their onboarding is too long or their pricing page is missing something, or shares a screenshot of their UI and asks for feedback.
+description: Compare the user's own screen or flow with real products. Use when the user asks for a design or UX review or audit, asks what's wrong with their UI or why users drop off, asks how their UI compares with other apps, wants to know if their onboarding is too long or their pricing page is missing something, or shares a screenshot of their UI and asks for feedback, even if they don't mention Screenrove.
 ---
 
 Use Screenrove's `check_my_ui` tool to compare the user's UI with the closest real references.

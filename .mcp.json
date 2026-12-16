@@ -2,7 +2,10 @@
   "mcpServers": {
     "screenrove": {
       "type": "http",
-      "url": "https://screenrove.com/mcp"
+      "url": "https://screenrove.com/mcp",
+      "headers": {
+        "X-Screenrove-Sign-In": "1"
+      }
     }
   }
 }
